@@ -2,7 +2,7 @@
 
 I built this dashboard to analyze sales data and find insights.
 
-Live Dashboard: https://revenue-intelligence-dashboard-vjhhgkqrappg76qzueevxy8.streamlit.app
+**Live Dashboard:** [Click here to view](https://revenue-intelligence-dashboard-vjhhgkqrappg76qzueevxy8.streamlit.app)
 
 ## What I Did
 
